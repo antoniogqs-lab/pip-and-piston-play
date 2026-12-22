@@ -1,6 +1,6 @@
 # Pip & Piston: public web beta
 
-The playable browser build of Pip & Piston (version 0.6.1), a QuirosWorks game.
+The playable browser build of Pip & Piston (version 0.6.2), a QuirosWorks game.
 
 Play it at https://play.quirosworks.com
 About the game: https://quirosworks.com
